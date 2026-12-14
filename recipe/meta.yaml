@@ -3,7 +3,7 @@
 
 package:
   name: r-arsenal
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c478e918a2f0c778c9c3ee10d200f70d14870310769640c1e8771bab2ca3c112
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
